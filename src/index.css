@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family: 'Outfit', sans-serif;
+  @apply bg-[#F1F5F9] text-slate-900 dark:bg-[#0B1120] dark:text-white;
+  transition: background-color .3s ease, color .3s ease;
+}
+
+.glass{
+  @apply backdrop-blur-xl border rounded-3xl;
+  background: rgba(255,255,255,0.55);
+  border-color: rgba(255,255,255,0.35);
+}
+
+.dark .glass{
+  background: rgba(255,255,255,0.05);
+  border-color: rgba(255,255,255,0.10);
+}
