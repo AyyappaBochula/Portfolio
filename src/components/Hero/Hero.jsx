@@ -3,8 +3,7 @@ import { motion } from "framer-motion";
 import { FaReact, FaDatabase, FaRocket } from "react-icons/fa";
 import { SiDjango } from "react-icons/si";
 import HeroSocial from "./HeroSocial";
-import profile from "../../assets/images/profile.png";
-
+import profile from "../../assets/images/Profile.png";
 
 export default function Hero() {
   return (
